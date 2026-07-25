@@ -1,8 +1,7 @@
-## Database
-## Session
+## Basic
 ## Routes
 ## Controller
-## Middleware
+## Pipeline
+## Filter
 ## Model
-## View
-## Template Engine
+## Template
